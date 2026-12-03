@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Left-Hand Rules Trainer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="title-block">
+      <h1>Left-Hand Rules Trainer</h1>
+      <p class="subtitle">Electromagnetism practice for electrical apprentices &middot; <strong>Electron flow (&minus; to +)</strong></p>
+    </div>
+    <div class="session">
+      <span id="sessionScore" aria-live="polite">Session: 0 / 0</span>
+      <button type="button" id="resetBtn" class="btn btn-ghost">Reset scores</button>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Practice areas">
+    <button type="button" role="tab" id="tab-cond" aria-controls="panel-cond" aria-selected="true" class="tab active">1. Conductors</button>
+    <button type="button" role="tab" id="tab-coil" aria-controls="panel-coil" aria-selected="false" class="tab" tabindex="-1">2. Coils</button>
+    <button type="button" role="tab" id="tab-gen" aria-controls="panel-gen" aria-selected="false" class="tab" tabindex="-1">3. Generator Action</button>
+  </nav>
+
+  <main id="panels">
+    <section id="panel-cond" class="panel" role="tabpanel" aria-labelledby="tab-cond"></section>
+    <section id="panel-coil" class="panel" role="tabpanel" aria-labelledby="tab-coil" hidden></section>
+    <section id="panel-gen" class="panel" role="tabpanel" aria-labelledby="tab-gen" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Shortcuts: press <kbd>1</kbd>/<kbd>2</kbd> to answer, <kbd>N</kbd> for a new challenge. &bull; = toward you (out of page), &times; = away from you (into page). Flux travels N &rarr; S outside a magnet.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
